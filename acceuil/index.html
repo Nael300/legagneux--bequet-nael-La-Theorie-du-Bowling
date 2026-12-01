@@ -5,63 +5,72 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>La Théorie du Bowling — Accueil</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.5;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 16px;
-        }
-
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-
-        .carte-materiel a {
-            display: inline-flex;
-            flex-direction: column;
-            align-items: center;
-            text-decoration: none;
-            color: inherit;
-        }
-    </style>
 </head>
 
 <body>
     <header>
+        <img src="../images/Logo du site.png" alt="Logo du site La Théorie du Bowling" />
         <h1>La Théorie du Bowling</h1>
         <nav>
             <ul>
-                <li><a href="../acceuil/index.html">Accueil</a></li>
                 <li><a href="../geste/index.html">Le geste</a></li>
                 <li><a href="../huilage/index.html">Les huilages</a></li>
                 <li><a href="../materiel/index.html">Le matériel</a></li>
                 <li><a href="../regles/index.html">Les règles</a></li>
                 <li><a href="../histoire/index.html">Point d'histoire</a></li>
-                <li><a href="../acceuil/presentation/index.html">Présentation</a></li>
-                <li><a href="../acceuil/contact/index.html">Contact</a></li>
+                <li><a href="presentation/index.html">Présentation</a></li>
+                <li><a href="contact/index.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section>
-            <h2>Bienvenue sur La Théorie du Bowling</h2>
-            <p>
-                Explore les fondamentaux du bowling : technique, entretien des
-                pistes, équipement, règles et histoire du sport.
-            </p>
+            <h2>Les grandes parties</h2>
+
+            <article>
+                <img src="../images/Jeu à 1 main.png" alt="Illustration de la partie Le geste" />
+                <h3><a href="../geste/index.html">Le geste</a></h3>
+                <p>1 main, 2 mains et leurs explications.</p>
+            </article>
+
+            <article>
+                <img src="../images/Huillage.png" alt="Illustration de la partie Les huilages" />
+                <h3><a href="../huilage/index.html">Les huilages</a></h3>
+                <p>Explications sur le huilage des pistes.</p>
+            </article>
+
+            <article>
+                <img src="../images/Sac 1 boule.png" alt="Illustration de la partie Le matériel" />
+                <img src="../images/sac à dos.png" alt="Sac à dos représentant la partie matériel de bowling" />
+                <h3><a href="../materiel/index.html">Le matériel</a></h3>
+                <p>Chaussures, boules, petit matériel et sacs.</p>
+            </article>
+
+            <article>
+                <img src="../images/Plastic Ball.png" alt="Illustration de la partie Les règles" />
+                <h3><a href="../regles/index.html">Les règles</a></h3>
+                <p>Explications sur les règles et le score.</p>
+            </article>
+
+            <article>
+                <img src="../images/Walter Ray Williams Jr.png" alt="Illustration de la partie Point d'histoire" />
+                <h3><a href="../histoire/index.html">Point d'histoire</a></h3>
+                <p>L'histoire du bowling et les joueurs.</p>
+            </article>
         </section>
 
-        <section class="carte-materiel">
-            <h2>Matériel</h2>
-            <a href="../materiel/index.html">
-                <img src="../images/sac-a-dos.png" alt="Sac à dos représentant la partie matériel de bowling"
-                    width="200" />
-                <span>sac à dos</span>
-            </a>
+        <section>
+            <h2>FAQ</h2>
+            <article>
+                <details>
+                    <summary>Que trouve-t-on sur ce site ?</summary>
+                    <p>
+                        Les explications sur le geste, les huilages, le matériel, les
+                        règles et l'histoire du bowling.
+                    </p>
+                </details>
+            </article>
         </section>
     </main>
 
