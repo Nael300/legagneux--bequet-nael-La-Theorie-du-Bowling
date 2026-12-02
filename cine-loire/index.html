@@ -85,4 +85,42 @@
     <section id="reservation">
       <h2>Réserver</h2>
       <form action="/reserver" method="post">
-        <label for
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+
+        <label for="places">Nombre de places</label>
+        <input type="number" id="places" name="places">
+
+        <p>Tarif :</p>
+        <input type="radio" id="tarif-plein" name="tarif" value="plein">
+        <label for="tarif-plein">Plein tarif</label>
+
+        <input type="radio" id="tarif-etudiant" name="tarif" value="etudiant">
+        <label for="tarif-etudiant">Tarif étudiant</label>
+
+        <label for="message">Message</label>
+        <input type="text" id="message" name="message">
+      </form>
+      <button>Réserver</button>
+    </section>
+
+    <aside id="acces">
+      <h2>Infos pratiques</h2>
+      <p>12 rue de la République, 45000 Orléans</p>
+      <p>Tram A et B — arrêt République</p>
+      <p>Ouvert du mardi au dimanche de 13 h 30 à 23 h.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2026 Ciné Loire — Orléans</p>
+  </footer>
+</body>
+
+</html>
