@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Théorie du Bowling — Jeu à 2 mains</title>
+</head>
+
+<body>
+    <header>
+        <img src="../images/Logo du site.png" alt="Logo du site La Théorie du Bowling" height="75" />
+        <h1>Jeu à 2 mains</h1>
+        <nav>
+            <ul>
+                <li><a href="../acceuil/index.html">Accueil</a></li>
+                <li><a href="index.html">Le geste</a></li>
+                <li><a href="../huilage/index.html">Les huilages</a></li>
+                <li><a href="../materiel/index.html">Le matériel</a></li>
+                <li><a href="../regles/index.html">Les règles</a></li>
+                <li><a href="../histoire/index.html">Point d'histoire</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Choisissez la variante à 2 mains</h2>
+            <ul>
+                <li><a href="jeu-2-mains.html">2 mains (version normale)</a></li>
+                <li><a href="back-up-2-mains.html">2 mains en bake-up</a></li>
+            </ul>
+            <p><a href="index.html">Retour au choix du geste</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>La Théorie du Bowling</p>
+    </footer>
+</body>
+
+</html>
