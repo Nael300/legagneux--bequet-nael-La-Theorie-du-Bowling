@@ -31,7 +31,6 @@
 
     <section id="programme">
       <h2>À l'affiche</h2>
-      <!-- À toi 1 -->
       <div class="grille">
         <article class="carte">
           <h3>Les Pieds dans la Loire</h3>
@@ -54,36 +53,39 @@
       </div>
     </section>
 
-    <section>
+    <section id="tarifs">
       <h2>Tarifs</h2>
-      <!-- À toi 2 -->
       <table>
-        <tr>
-          <td>Public</td>
-          <td>Quand ?</td>
-          <td>Prix</td>
-        </tr>
-        <tr>
-          <td>Plein tarif</td>
-          <td>Tous les jours</td>
-          <td>9 €</td>
-        </tr>
-        <tr>
-          <td>Étudiant</td>
-          <td>Du lundi au jeudi</td>
-          <td>5 €</td>
-        </tr>
-        <tr>
-          <td>Moins de 14 ans</td>
-          <td>Tous les jours</td>
-          <td>4,50 €</td>
-        </tr>
+        <caption>Prix d'une place, toutes séances</caption>
+        <thead>
+          <tr>
+            <th scope="col">Public</th>
+            <th scope="col">Quand ?</th>
+            <th scope="col">Prix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Plein tarif</th>
+            <td>Tous les jours</td>
+            <td><span class="prix">9 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Étudiant</th>
+            <td>Du lundi au jeudi</td>
+            <td><span class="prix">5 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Moins de 14 ans</th>
+            <td>Tous les jours</td>
+            <td><span class="prix">4,50 €</span></td>
+          </tr>
+        </tbody>
       </table>
     </section>
 
     <section>
       <h2>Réserver</h2>
-      <!-- À toi 3 et 4 -->
       <form action="/reserver" method="post">
         Nom
         <input type="text" id="nom" name="nom">
