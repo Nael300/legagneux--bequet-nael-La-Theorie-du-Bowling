@@ -1,0 +1,108 @@
+.page-accueil nav ul li:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.page-accueil nav ul li:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+.accueil-bandeau {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.accueil-bandeau h1 {
+    margin: 0;
+}
+
+.page-accueil main {
+    max-width: 1050px;
+}
+
+.accueil-grille {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.carte-accueil {
+    flex: 0 1 290px;
+    background-color: #1d4ed8;
+    color: #f8fafc;
+    border: 1px solid #1e3a5f;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.carte-accueil img {
+    width: 100%;
+    max-width: 240px;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 14px;
+}
+
+.carte-accueil h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #fbbf24;
+}
+
+.carte-accueil p {
+    margin: 0;
+    color: #f8fafc;
+}
+
+.carte-accueil a:has(img) {
+    color: #f8fafc;
+}
+
+.carte-accueil a:has(img):hover {
+    color: #fbbf24;
+}
+
+.carte-accueil:nth-child(2) img {
+    object-fit: contain;
+    background-color: #0f1b2d;
+    padding: 4px;
+}
+
+.carte-accueil:nth-child(5) img {
+    object-fit: cover;
+    object-position: 50% 15%;
+}
+
+@media (min-width: 960px) {
+    .accueil-grille {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 24px;
+    }
+
+    .carte-accueil {
+        grid-column: span 2;
+    }
+
+    .carte-accueil:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .carte-accueil:nth-child(5) {
+        grid-column: 4 / span 2;
+    }
+}
+
+@media (max-width: 600px) {
+    .page-accueil nav ul li:nth-child(4),
+    .page-accueil nav ul li:nth-child(5) {
+        grid-column: auto;
+    }
+}

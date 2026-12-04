@@ -1,6 +1,6 @@
 body {
-    background-color: #132238;
-    color: #e6e6eb;
+    background-color: #c0c0c0;
+    color: #132238;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
     margin: 0;
@@ -15,11 +15,11 @@ main {
 h1,
 h2,
 h3 {
-    color: #b91c1c;
+    color: #1d4ed8;
 }
 
 h1 {
-    border-bottom: 2px solid #dc2626;
+    border-bottom: 2px solid #f59e0b;
     padding-bottom: 8px;
     display: inline-block;
 }
@@ -27,9 +27,16 @@ h1 {
 nav ul {
     list-style: none;
     padding: 0;
+    margin: 0 0 0 auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 14px;
+    max-width: 600px;
+}
+
+nav ul li {
+    grid-column: span 2;
     display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
 }
 
 main ul {
@@ -44,20 +51,28 @@ nav a,
 main a,
 footer a {
     display: inline-block;
-    background-color: #b91c1c;
-    color: #ffffff;
+    background-color: #f59e0b;
+    color: #132238;
     text-decoration: none;
     font-weight: bold;
-    padding: 6px 14px;
+    padding: 8px 16px;
     border-radius: 999px;
-    border: 1px solid #dc2626;
+    border: 1px solid #d97706;
     transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+nav a {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
 }
 
 nav a:hover,
 main a:hover,
 footer a:hover {
-    background-color: #ef4444;
+    background-color: #f59e0b;
+    color: #ffffff;
+    border-color: #1e40af;
     transform: translateY(-1px);
 }
 
@@ -74,16 +89,17 @@ main a:has(img) {
 
 main a:has(img):hover {
     background-color: transparent;
+    color: #1d4ed8;
     transform: none;
 }
 
 main a:has(img) img {
-    border: 2px solid #b91c1c;
+    border: 2px solid #cbd5e1;
     transition: border-color 0.2s ease, transform 0.15s ease;
 }
 
 main a:has(img):hover img {
-    border-color: #ef4444;
+    border-color: #f59e0b;
     transform: translateY(-2px);
 }
 
@@ -100,7 +116,7 @@ section {
 article {
     margin-bottom: 32px;
     padding-bottom: 20px;
-    border-bottom: 1px solid #34363d;
+    border-bottom: 1px solid #cbd5e1;
 }
 
 article h3 {
@@ -120,8 +136,8 @@ article p {
 footer {
     margin-top: 40px;
     padding-top: 16px;
-    border-top: 1px solid #d4d4d8;
-    color: #a8abb3;
+    border-top: 1px solid #cbd5e1;
+    color: #475569;
 }
 
 main ul.liste-caracteristiques {
@@ -132,4 +148,15 @@ main ul.liste-caracteristiques {
 
 main ul.liste-caracteristiques li {
     margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        margin: 0 auto;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav ul li {
+        grid-column: auto;
+    }
 }
