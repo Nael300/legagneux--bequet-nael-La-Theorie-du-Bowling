@@ -5,9 +5,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>La Théorie du Bowling — Le geste</title>
+    <link rel="icon" type="image/png" href="../images/Logo du site.png" />
+    <link rel="stylesheet" href="../style.css" />
 </head>
 
-<body>
+<body class="page-geste">
     <header>
         <img src="../images/Logo du site.png" alt="Logo du site La Théorie du Bowling" height="75" />
         <h1>Le geste</h1>
@@ -24,24 +26,47 @@
     </header>
 
     <main>
-        <section>
+        <section class="geste-bloc">
             <h2>Choisissez votre style de jeu</h2>
-            <ul>
+            <ul class="geste-opposition">
                 <li>
-                    <a href="1 main.html">
+                    <a class="carte-geste" href="1 main.html">
+                        <span class="geste-badge">1 main</span>
                         <img src="../images/Jeu à 1 main.png" alt="Jeu à 1 main" height="150" />
-                        <br />
-                        Jeu à 1 main
+                        <span class="geste-titre">Jeu à 1 main</span>
+                        <span class="geste-accroche">Apprends le jeu à une main comme EJ Tackett</span>
                     </a>
                 </li>
+                <li class="geste-vs" aria-hidden="true">VS</li>
                 <li>
-                    <a href="2 mains.html">
+                    <a class="carte-geste" href="2 mains.html">
+                        <span class="geste-badge">2 mains</span>
                         <img src="../images/Jeu à 2 mains.png" alt="Jeu à 2 mains" height="150" />
-                        <br />
-                        Jeu à 2 mains
+                        <span class="geste-titre">Jeu à 2 mains</span>
+                        <span class="geste-accroche">Apprends le jeu à deux mains comme Jason Belmonte</span>
                     </a>
                 </li>
             </ul>
+        </section>
+
+        <section class="geste-explications">
+            <h2>Explications</h2>
+            <div class="geste-explications-grille">
+                <div class="geste-explication-item">
+                    <h3>Jeu à 1 main</h3>
+                    <p>
+                        Style classique fondé sur un balancier régulier et une libération contrôlée, idéal pour
+                        construire une trajectoire stable et précise sur la piste.
+                    </p>
+                </div>
+                <div class="geste-explication-item">
+                    <h3>Jeu à 2 mains</h3>
+                    <p>
+                        Style moderne où la main non dominante soutient la boule, permettant d'augmenter la rotation
+                        et de générer une réaction plus marquée en fin de piste.
+                    </p>
+                </div>
+            </div>
         </section>
     </main>
 

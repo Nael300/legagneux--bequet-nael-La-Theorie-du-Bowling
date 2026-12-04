@@ -5,35 +5,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>La Théorie du Bowling — Accueil</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.5;
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 16px;
-        }
-
-        header img {
-            max-height: 75px;
-            width: auto;
-            height: auto;
-        }
-
-        main img {
-            width: 240px;
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 8px 0;
-        }
-    </style>
+    <link rel="icon" type="image/png" href="../images/Logo du site.png" />
+    <link rel="stylesheet" href="../style.css" />
 </head>
 
-<body>
-    <header>
-        <img src="../images/Logo du site.png" alt="Logo du site La Théorie du Bowling" />
-        <h1>La Théorie du Bowling</h1>
+<body class="page-accueil">
+    <header class="accueil-header">
+        <div class="accueil-bandeau">
+            <img src="../images/Logo du site.png" alt="Logo du site La Théorie du Bowling" height="75" />
+            <h1>La Théorie du Bowling</h1>
+        </div>
         <nav>
             <ul>
                 <li><a href="../geste/index.html">Le geste</a></li>
@@ -45,39 +26,41 @@
         </nav>
     </header>
 
-    <main>
+    <main class="accueil-main">
         <section>
             <h2>Les grandes parties</h2>
 
-            <article>
-                <img src="../images/Jeu à 1 main.png" alt="Illustration de la partie Le geste" />
-                <h3><a href="../geste/index.html">Le geste</a></h3>
-                <p>1 main, 2 mains et leurs explications.</p>
-            </article>
+            <div class="accueil-grille">
+                <article class="carte-accueil">
+                    <img src="../images/Jeu à 1 main.png" alt="Illustration de la partie Le geste" width="240" />
+                    <h3><a href="../geste/index.html">Le geste</a></h3>
+                    <p>1 main, 2 mains et leurs explications.</p>
+                </article>
 
-            <article>
-                <img src="../images/Huillage.png" alt="Illustration de la partie Les huilages" />
-                <h3><a href="../huilage/index.html">Les huilages</a></h3>
-                <p>Explications sur le huilage des pistes.</p>
-            </article>
+                <article class="carte-accueil">
+                    <img src="../images/Huillage.png" alt="Illustration de la partie Les huilages" width="240" />
+                    <h3><a href="../huilage/index.html">Les huilages</a></h3>
+                    <p>Explications sur le huilage des pistes.</p>
+                </article>
 
-            <article>
-                <img src="../images/Sac à dos.png" alt="Sac à dos représentant la partie matériel de bowling" />
-                <h3><a href="../materiel/index.html">Le matériel</a></h3>
-                <p>Chaussures, boules, petit matériel et sacs.</p>
-            </article>
+                <article class="carte-accueil">
+                    <img src="../images/Sac à dos.png" alt="Sac à dos représentant la partie matériel de bowling" width="240" />
+                    <h3><a href="../materiel/index.html">Le matériel</a></h3>
+                    <p>Chaussures, boules, petit matériel et sacs.</p>
+                </article>
 
-            <article>
-                <img src="../images/Les règles.png" alt="Illustration de la partie Les règles" />
-                <h3><a href="../regles/index.html">Les règles</a></h3>
-                <p>Explications sur les règles et le score.</p>
-            </article>
+                <article class="carte-accueil">
+                    <img src="../images/Les règles.png" alt="Illustration de la partie Les règles" width="240" />
+                    <h3><a href="../regles/index.html">Les règles</a></h3>
+                    <p>Explications sur les règles et le score.</p>
+                </article>
 
-            <article>
-                <img src="../images/Walter Ray Williams Jr.png" alt="Illustration de la partie Point d'histoire" />
-                <h3><a href="../histoire/index.html">Point d'histoire</a></h3>
-                <p>L'histoire du bowling et les joueurs.</p>
-            </article>
+                <article class="carte-accueil">
+                    <img src="../images/Walter Ray Williams Jr.png" alt="Illustration de la partie Point d'histoire" width="240" />
+                    <h3><a href="../histoire/index.html">Point d'histoire</a></h3>
+                    <p>L'histoire du bowling et les joueurs.</p>
+                </article>
+            </div>
         </section>
     </main>
 

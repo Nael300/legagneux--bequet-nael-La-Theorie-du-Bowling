@@ -5,9 +5,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>La Théorie du Bowling — Les huilages</title>
+    <link rel="icon" type="image/png" href="../images/Logo du site.png" />
+    <link rel="stylesheet" href="../style.css" />
 </head>
 
-<body>
+<body class="page-huilage">
     <header>
         <img src="../images/Logo du site.png" alt="Logo du site La Théorie du Bowling" height="75" />
         <h1>Les huilages</h1>
@@ -24,42 +26,44 @@
     </header>
 
     <main>
-        <section>
-            <h2>Pourquoi le huilage est essentiel</h2>
-            <p>
-                Beaucoup de personnes pensent qu'au bowling il suffit d'envoyer fort la boule sur la quille
-                de tête alors que c'est bien plus complexe que ça. Si la quille de tête est frappée de face,
-                le joueur risque de laisser les quilles se trouvant sur les côtés. Le meilleur moyen de faire
-                tomber toutes les quilles est que la boule vienne heurter dans la poche avec un angle d'entrée
-                entre 4 et 6 degrés. C'est pour cela que les boules ont une certaine courbe.
-            </p>
-            <p>
-                Les huilages au bowling sont extrêmement importants pour différentes raisons. Le huilage permet
-                de protéger les pistes mais également aux joueurs de jouer. Une piste de bowling a besoin de
-                cette fine couche d'huile pour amortir l'impact avec les boules. Pour un joueur confirmé il est
-                impossible d'imaginer jouer s'il n'y a pas d'huile sur la piste car l'huile permet de faire
-                baisser la friction de la boule avec la piste.
-            </p>
-            <img src="../images/Huillage.png" alt="Schéma de huilage de piste de bowling" width="240" />
-        </section>
+        <div class="huilage-intro-grille">
+            <section class="huilage-bloc">
+                <h2>Pourquoi le huilage est essentiel</h2>
+                <p>
+                    Beaucoup de personnes pensent qu'au bowling il suffit d'envoyer fort la boule sur la quille
+                    de tête alors que c'est bien plus complexe que ça. Si la quille de tête est frappée de face,
+                    le joueur risque de laisser les quilles se trouvant sur les côtés. Le meilleur moyen de faire
+                    tomber toutes les quilles est que la boule vienne heurter dans la poche avec un angle d'entrée
+                    entre 4 et 6 degrés. C'est pour cela que les boules ont une certaine courbe.
+                </p>
+                <p>
+                    Les huilages au bowling sont extrêmement importants pour différentes raisons. Le huilage permet
+                    de protéger les pistes mais également aux joueurs de jouer. Une piste de bowling a besoin de
+                    cette fine couche d'huile pour amortir l'impact avec les boules. Pour un joueur confirmé il est
+                    impossible d'imaginer jouer s'il n'y a pas d'huile sur la piste car l'huile permet de faire
+                    baisser la friction de la boule avec la piste.
+                </p>
+                <img class="huilage-schema-principal" src="../images/Huillage.png" alt="Schéma de huilage de piste de bowling" width="240" />
+            </section>
 
-        <section>
-            <h2>Les effets et la rotation</h2>
-            <p>
-                Les effets, c'est un terme que beaucoup de personnes utilisent sans vraiment le comprendre.
-                Un joueur de bowling ne met pas vraiment d'effets dans la boule, il met de la rotation avec
-                un axe latéral dans la boule et c'est la friction de la boule avec la piste qui fait réagir
-                la boule.
-            </p>
-        </section>
+            <section class="huilage-bloc">
+                <h2>Les effets et la rotation</h2>
+                <p>
+                    Les effets, c'est un terme que beaucoup de personnes utilisent sans vraiment le comprendre.
+                    Un joueur de bowling ne met pas vraiment d'effets dans la boule, il met de la rotation avec
+                    un axe latéral dans la boule et c'est la friction de la boule avec la piste qui fait réagir
+                    la boule.
+                </p>
+            </section>
+        </div>
 
-        <section>
+        <section class="huilage-caracteristiques-bloc">
             <h2>Les 4 caractéristiques d'un huilage</h2>
             <p>
                 Il existe des milliers de huilages différents, mais il n'en existe pas deux identiques.
                 Un huilage a 4 caractéristiques qui permettent de les différencier :
             </p>
-            <ul>
+            <ul class="liste-caracteristiques huilage-caracteristiques-grille">
                 <li><strong>Motif :</strong> la répartition de l'huile sur la piste.</li>
                 <li><strong>Longueur :</strong> la distance de la zone huilée.</li>
                 <li><strong>Épaisseur :</strong> l'épaisseur d'huile.</li>
@@ -67,63 +71,80 @@
             </ul>
         </section>
 
-        <section>
+        <section class="huilage-types-bloc">
             <h2>Différences entre huilage long, court, médium et à plat</h2>
 
-            <article>
-                <h3>Huilage court</h3>
-                <img src="../images/Huillage court.png" alt="Schéma d'un huilage court" width="240" />
-                <p>
-                    L'huile s'arrête tôt sur la piste, ce qui laisse une longue zone sèche en fin de parcours.
-                    La boule accroche beaucoup plus vite et peut hooker très tôt si le joueur ne contrôle pas
-                    sa trajectoire.
-                </p>
-                <p>
-                    <strong>Difficulté :</strong> Élevée. La zone sèche précoce rend les angles très sensibles
-                    et demande une grande précision ainsi qu'une bonne maîtrise de la vitesse et de la rotation
-                    pour ne pas voir la boule partir trop tôt.
-                </p>
-            </article>
+            <div class="huilage-types-grille">
+                <article class="carte-huilage">
+                    <span class="huilage-badge diff-elevee">Difficulté : Élevée</span>
+                    <h3>Huilage court</h3>
+                    <img src="../images/Huillage court.png" alt="Schéma d'un huilage court" width="240" />
+                    <ul class="huilage-details">
+                        <li>
+                            <strong>Comportement :</strong> L'huile s'arrête tôt sur la piste, ce qui laisse une
+                            longue zone sèche en fin de parcours. La boule accroche beaucoup plus vite et peut hooker
+                            très tôt si le joueur ne contrôle pas sa trajectoire.
+                        </li>
+                        <li>
+                            <strong>Difficulté :</strong> Élevée. La zone sèche précoce rend les angles très sensibles
+                            et demande une grande précision ainsi qu'une bonne maîtrise de la vitesse et de la rotation
+                            pour ne pas voir la boule partir trop tôt.
+                        </li>
+                    </ul>
+                </article>
 
-            <article>
-                <h3>Huilage médium</h3>
-                <p>
-                    C'est une longueur intermédiaire qui offre un équilibre entre glisse sur l'avant de la piste
-                    et réaction vers l'arrière. C'est un repère courant pour travailler la lecture de piste.
-                </p>
-                <p>
-                    <strong>Difficulté :</strong> Modérée. Il reste accessible tout en demandant de savoir
-                    s'adapter quand la piste commence à se vider ou à se transformer au fil des lignes.
-                </p>
-            </article>
+                <article class="carte-huilage">
+                    <span class="huilage-badge diff-moderee">Difficulté : Modérée</span>
+                    <h3>Huilage médium</h3>
+                    <img src="../images/Huillage medium.png" alt="Schéma d'un huilage médium" width="240" />
+                    <ul class="huilage-details">
+                        <li>
+                            <strong>Comportement :</strong> C'est une longueur intermédiaire qui offre un équilibre
+                            entre glisse sur l'avant de la piste et réaction vers l'arrière. C'est un repère courant
+                            pour travailler la lecture de piste.
+                        </li>
+                        <li>
+                            <strong>Difficulté :</strong> Modérée. Il reste accessible tout en demandant de savoir
+                            s'adapter quand la piste commence à se vider ou à se transformer au fil des lignes.
+                        </li>
+                    </ul>
+                </article>
 
-            <article>
-                <h3>Huilage long</h3>
-                <img src="../images/Huillage long.png" alt="Schéma d'un huilage long" width="240" />
-                <p>
-                    La couche d'huile s'étend loin sur la piste, réduisant la friction sur une grande distance.
-                    La boule conserve plus longtemps sa ligne avant d'amorcer sa courbe vers la poche.
-                </p>
-                <p>
-                    <strong>Difficulté :</strong> Élevée. Comme la boule accroche plus tard, il faut souvent plus
-                    de rotation, de puissance ou un matériel adapté pour obtenir un angle d'entrée suffisant
-                    (4 à 6 degrés) dans la poche.
-                </p>
-            </article>
+                <article class="carte-huilage">
+                    <span class="huilage-badge diff-elevee">Difficulté : Élevée</span>
+                    <h3>Huilage long</h3>
+                    <img src="../images/Huillage long.png" alt="Schéma d'un huilage long" width="240" />
+                    <ul class="huilage-details">
+                        <li>
+                            <strong>Comportement :</strong> La couche d'huile s'étend loin sur la piste, réduisant la
+                            friction sur une grande distance. La boule conserve plus longtemps sa ligne avant
+                            d'amorcer sa courbe vers la poche.
+                        </li>
+                        <li>
+                            <strong>Difficulté :</strong> Élevée. Comme la boule accroche plus tard, il faut souvent
+                            plus de rotation, de puissance ou un matériel adapté pour obtenir un angle d'entrée
+                            suffisant (4 à 6 degrés) dans la poche.
+                        </li>
+                    </ul>
+                </article>
 
-            <article>
-                <h3>Huilage à plat (flat)</h3>
-                <img src="../images/Huillage à plat.png" alt="Schéma d'un huilage à plat" width="240" />
-                <p>
-                    La répartition de l'huile est très uniforme du centre vers les bords (ratio faible, proche
-                    de 1:1), sans vraie zone de sécurité sur les extérieurs.
-                </p>
-                <p>
-                    <strong>Difficulté :</strong> Très élevée. Il n'y a quasiment pas de marge d'erreur : dès
-                    qu'on s'écarte de la bonne ligne, la boule ne bénéficie pas d'un fort contraste de friction
-                    pour revenir naturellement vers la poche.
-                </p>
-            </article>
+                <article class="carte-huilage">
+                    <span class="huilage-badge diff-tres-elevee">Difficulté : Très élevée</span>
+                    <h3>Huilage à plat (flat)</h3>
+                    <img src="../images/Huillage à plat.png" alt="Schéma d'un huilage à plat" width="240" />
+                    <ul class="huilage-details">
+                        <li>
+                            <strong>Comportement :</strong> La répartition de l'huile est très uniforme du centre vers
+                            les bords (ratio faible, proche de 1:1), sans vraie zone de sécurité sur les extérieurs.
+                        </li>
+                        <li>
+                            <strong>Difficulté :</strong> Très élevée. Il n'y a quasiment pas de marge d'erreur : dès
+                            qu'on s'écarte de la bonne ligne, la boule ne bénéficie pas d'un fort contraste de
+                            friction pour revenir naturellement vers la poche.
+                        </li>
+                    </ul>
+                </article>
+            </div>
         </section>
     </main>
 

@@ -1,8 +1,9 @@
 /* =========================================================
-   Thème « Ciné Loire » – NE PAS MODIFIER CE FICHIER
-   Il habille les balises HTML et quelques classes :
-   .a-la-une  .grille  .carte  .badge  .prix  .bouton
-   Lis le guide du thème pour savoir comment t'en servir.
+   Ciné Loire – ta feuille de style, À COMPLÉTER
+   La page est déjà presque habillée : il manque des règles.
+   Cherche les commentaires « À TOI » et écris les propriétés
+   demandées à la place. Une étape, Ctrl+S, tu regardes.
+   ★ facile   ★★ un peu plus dur   BONUS si tu as fini
    ========================================================= */
 
 :root {
@@ -18,10 +19,10 @@
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  background: var(--fond);
-  color: var(--noir);
   line-height: 1.5;
+  font-family: Arial, sans-serif;
+  background-color: #F4F4F6;
+  color: #111111;
 }
 
 img { max-width: 100%; display: block; }
@@ -32,11 +33,18 @@ body > header {
   position: sticky; top: 0; z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 12px; padding: 14px 6%;
-  background: var(--noir); color: #fff;
+  background-color: #111111;
+  color: #FFFFFF;
 }
 body > header p { margin: 0; font-size: 1.4rem; font-weight: 800; letter-spacing: .5px; }
-body > header strong { color: var(--jaune); }
-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+body > header strong {
+  color: #DDF849;
+}
+nav ul {
+  list-style: none; flex-wrap: wrap; margin: 0; padding: 0;
+  display: flex;
+  gap: 6px;
+}
 nav a {
   display: block; padding: 6px 14px; border-radius: 999px;
   color: #fff; text-decoration: none; font-weight: 600;
@@ -65,10 +73,17 @@ main > section { margin: 48px 0; }
 .a-la-une > :not(img) { grid-column: 2; }
 
 /* ---------- Grille de cartes ---------- */
-.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.grille {
+  flex-wrap: wrap;
+  display: flex;
+  gap: 20px;
+}
+.carte { flex: 1; min-width: 220px; } /* déjà écrit : chaque carte prend une part égale */
 .carte {
-  background: #fff; border-radius: var(--rayon); overflow: hidden;
+  overflow: hidden;
   box-shadow: 0 6px 18px rgba(0,0,0,.08); transition: transform .2s;
+  background-color: #FFFFFF;
+  border-radius: 14px;
   padding-bottom: 16px;
 }
 .carte:hover { transform: translateY(-6px); }
@@ -80,23 +95,36 @@ main > section { margin: 48px 0; }
 /* ---------- Petites étiquettes ---------- */
 .badge {
   display: inline-block; margin: 2px 4px 2px 0; padding: 3px 12px;
-  border-radius: 999px; background: var(--violet); color: #fff;
-  font-weight: 700; font-size: .85rem;
+  font-size: .85rem;
+  background-color: #4B00EB;
+  color: #FFFFFF;
+  font-weight: bold;
+  border-radius: 999px;
 }
 .prix {
-  display: inline-block; padding: 2px 10px; border-radius: 8px;
-  background: var(--jaune); color: var(--noir); font-weight: 800;
+  display: inline-block; padding: 2px 10px;
+  background-color: #DDF849;
+  color: #111111;
+  font-weight: bold;
+  border-radius: 8px;
 }
 .bouton {
-  display: inline-block; padding: 12px 24px; border-radius: 999px;
-  background: var(--jaune); color: var(--noir); font-weight: 800; text-decoration: none;
+  display: inline-block; padding: 12px 24px;
+  background-color: #DDF849;
+  color: #111111;
+  font-weight: bold;
+  border-radius: 999px;
+  text-decoration: none;
 }
 .bouton:hover { background: #fff; }
 
 /* ---------- Tableau ---------- */
 table { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--rayon); overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,.08); }
 caption { text-align: left; font-weight: 700; padding: 0 0 10px; color: var(--gris); }
-thead th { background: var(--violet); color: #fff; }
+thead th {
+  background-color: #4B00EB;
+  color: #FFFFFF;
+}
 th, td { padding: 12px 16px; text-align: left; }
 tbody tr:nth-child(even) { background: #F1EDFF; }
 tbody th { font-weight: 700; }
@@ -124,8 +152,10 @@ button:hover { background: var(--noir); }
 
 /* ---------- Encadré ---------- */
 aside {
-  margin: 48px 0; padding: 20px 24px; border-left: 8px solid var(--violet);
-  background: var(--jaune); border-radius: var(--rayon);
+  margin: 48px 0; padding: 20px 24px;
+  background-color: #DDF849;
+  border-radius: 14px;
+  border-left: 8px solid #4B00EB;
 }
 aside h2 { margin-bottom: 4px; }
 
