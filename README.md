@@ -14,6 +14,6 @@ Auteur : Legagneux--Bequet Naël
 
 # Texte :
 
-**La Théorie du Bowling** est un site web statique réalisé en HTML5 et CSS3 ayant pour objectif de vulgariser et d'expliquer les aspects techniques, tactiques et historiques du bowling sportif.
+**La Théorie du Bowling** est un site web statique réalisé en HTML, CSS et Javascript ayant pour objectif de vulgariser et d'expliquer les aspects techniques, tactiques et historiques du bowling sportif.
 
 À travers six pages thématiques, le site permet de comprendre comment la lecture de piste (les huilages), la maîtrise du geste et le choix du matériel influencent la trajectoire de la boule, tout en découvrant les règles du jeu et les grandes figures de la PBA.
