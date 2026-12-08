@@ -150,6 +150,56 @@ main ul.liste-caracteristiques li {
     margin-bottom: 8px;
 }
 
+#burger {
+    display: none;
+    position: relative;
+    z-index: 10;
+    background-color: #f59e0b;
+    color: #132238;
+    border: 1px solid #d97706;
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 767px) {
+    header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    #burger {
+        display: inline-block;
+    }
+
+    #menu {
+        display: none;
+        width: 100%;
+    }
+
+    #menu.ouverte {
+        display: block;
+        margin-top: 12px;
+    }
+
+    #menu.ouverte ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        max-width: none;
+        margin: 0;
+        grid-template-columns: none;
+    }
+
+    #menu.ouverte ul li {
+        grid-column: auto;
+    }
+}
+
 @media (max-width: 600px) {
     nav ul {
         margin: 0 auto;

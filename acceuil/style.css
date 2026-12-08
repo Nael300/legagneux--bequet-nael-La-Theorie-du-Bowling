@@ -95,6 +95,19 @@
     object-position: 50% 15%;
 }
 
+#burger {
+    display: none;
+    position: relative;
+    z-index: 10;
+    background-color: #f59e0b;
+    color: #132238;
+    border: 1px solid #d97706;
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
 @media (min-width: 960px) {
     .accueil-grille {
         display: grid;
@@ -112,6 +125,58 @@
 
     .carte-accueil:nth-child(5) {
         grid-column: 4 / span 2;
+    }
+}
+
+@media (max-width: 767px) {
+    .accueil-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    #burger {
+        display: inline-block;
+    }
+
+    #menu {
+        display: none;
+        width: 100%;
+    }
+
+    #menu.ouverte {
+        display: block;
+        margin-top: 12px;
+    }
+
+    #menu.ouverte ul {
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+        padding: 0;
+        gap: 10px;
+        max-width: none;
+        margin: 0;
+    }
+
+    #menu.ouverte ul li,
+    .page-accueil #menu.ouverte ul li:nth-child(4),
+    .page-accueil #menu.ouverte ul li:nth-child(5) {
+        grid-column: auto;
+    }
+
+    #menu.ouverte ul li a {
+        display: block;
+        background-color: #f59e0b;
+        color: #132238;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 16px;
+        border-radius: 999px;
+        border: 1px solid #d97706;
+        text-align: center;
     }
 }
 
