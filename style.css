@@ -1,5 +1,5 @@
 body {
-    background-color: #c0c0c0;
+    background-color: #ffffff;
     color: #132238;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
@@ -70,7 +70,7 @@ nav a {
 nav a:hover,
 main a:hover,
 footer a:hover {
-    background-color: #f59e0b;
+    background-color: #1d4ed8;
     color: #ffffff;
     border-color: #1e40af;
     transform: translateY(-1px);

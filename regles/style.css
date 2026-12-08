@@ -1,0 +1,101 @@
+.page-regles main {
+    max-width: 1040px;
+}
+
+.regles-intro-bloc,
+.regles-bloc {
+    background-color: #1d4ed8;
+    color: #f8fafc;
+    border: 1px solid #1e40af;
+    border-radius: 12px;
+    padding: 22px;
+    margin-top: 24px;
+}
+
+.regles-intro-bloc h2,
+.regles-bloc h2 {
+    margin-top: 0;
+    color: #fbbf24;
+}
+
+.regles-intro-contenu {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.regles-intro-contenu p {
+    margin: 0;
+    color: #f8fafc;
+}
+
+.regles-schema {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    object-fit: contain;
+    background-color: #000000;
+    padding: 8px;
+    border: 2px solid #fbbf24;
+    border-radius: 8px;
+    margin: 0 auto;
+    display: block;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.regles-schema:hover {
+    border-color: #fbbf24;
+    transform: translateY(-2px);
+}
+
+main ul.liste-regles-cartes {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+main ul.liste-regles-cartes li {
+    background-color: #000000;
+    color: #f8fafc;
+    border: 1px solid #1e3a5f;
+    border-left: 4px solid #fbbf24;
+    border-radius: 8px;
+    padding: 14px 16px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+main ul.liste-regles-cartes li:hover {
+    transform: translateY(-2px);
+    border-color: #fbbf24;
+    border-left-color: #fbbf24;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.repere-regle {
+    display: inline-block;
+    background-color: #fbbf24;
+    color: #000000;
+    border: 1px solid #fbbf24;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 2px 9px;
+    border-radius: 999px;
+    margin-right: 8px;
+    margin-bottom: 6px;
+}
+
+@media (min-width: 768px) {
+    .regles-intro-contenu {
+        grid-template-columns: 1.5fr 0.8fr;
+    }
+
+    main ul.liste-regles-cartes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

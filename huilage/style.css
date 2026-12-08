@@ -1,0 +1,180 @@
+.page-huilage main {
+    max-width: 1060px;
+}
+
+.huilage-intro-grille {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.huilage-bloc,
+.huilage-caracteristiques-bloc,
+.huilage-types-bloc {
+    margin-top: 0;
+    background-color: #1d4ed8;
+    color: #f8fafc;
+    border: 1px solid #1e40af;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.huilage-caracteristiques-bloc,
+.huilage-types-bloc {
+    margin-top: 24px;
+}
+
+.huilage-bloc h2,
+.huilage-caracteristiques-bloc h2,
+.huilage-types-bloc h2 {
+    margin-top: 0;
+    color: #fbbf24;
+}
+
+.huilage-schema-principal {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+    background-color: #000000;
+    padding: 8px;
+    border: 2px solid #fbbf24;
+    border-radius: 8px;
+    margin: 16px auto 0 auto;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.huilage-schema-principal:hover {
+    border-color: #fbbf24;
+    transform: translateY(-2px);
+}
+
+main ul.huilage-caracteristiques-grille {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+main ul.huilage-caracteristiques-grille li {
+    background-color: #000000;
+    color: #f8fafc;
+    border: 1px solid #1e3a5f;
+    border-left: 4px solid #fbbf24;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 0;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+main ul.huilage-caracteristiques-grille li:hover {
+    transform: translateY(-2px);
+    border-color: #fbbf24;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.huilage-types-grille {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 18px;
+}
+
+.carte-huilage {
+    background-color: #000000;
+    color: #f8fafc;
+    border: 1px solid #1e3a5f;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 0;
+    padding-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carte-huilage:hover {
+    transform: translateY(-3px);
+    border-color: #fbbf24;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.carte-huilage h3 {
+    margin: 0;
+    color: #fbbf24;
+}
+
+.huilage-badge {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 0.78rem;
+    font-weight: bold;
+    border-radius: 999px;
+    padding: 3px 11px;
+}
+
+.huilage-badge.diff-moderee {
+    background-color: #1d4ed8;
+    color: #f8fafc;
+    border: 1px solid #fbbf24;
+}
+
+.huilage-badge.diff-elevee {
+    background-color: #fbbf24;
+    color: #000000;
+    border: 1px solid #fbbf24;
+}
+
+.huilage-badge.diff-tres-elevee {
+    background-color: #fbbf24;
+    color: #000000;
+    border: 1px solid #fbbf24;
+}
+
+.carte-huilage img {
+    width: 100%;
+    max-width: 260px;
+    height: 150px;
+    object-fit: contain;
+    background-color: #000000;
+    padding: 6px;
+    border: 2px solid #fbbf24;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+main ul.huilage-details {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+main ul.huilage-details li {
+    background-color: #132238;
+    color: #f8fafc;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+@media (min-width: 820px) {
+    .huilage-intro-grille {
+        grid-template-columns: 1.35fr 0.9fr;
+        align-items: start;
+    }
+
+    main ul.huilage-caracteristiques-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .huilage-types-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
