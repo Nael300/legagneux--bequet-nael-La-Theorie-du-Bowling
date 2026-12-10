@@ -10,7 +10,7 @@ Auteur : Legagneux--Bequet Naël
 - **Les huilages** (`huilage/index.html`) : fonctionnement des motifs d'huile sur la piste (longueur, épaisseur, ratio et types d'huilage).
 - **Le matériel** (`materiel/index.html`) : présentation de l'équipement essentiel (boules, chaussures, accessoires).
 - **Les règles** (`regles/index.html`) : déroulement d'une partie, comptage des points (strikes, spares) et règles officielles.
-- **Point d'histoire** (`histoire/index.html`) : portraits et palmarès des 12 joueurs légendaires qui ont marqué l'histoire du bowling.
+- **Point d'histoire** (`histoire/index.html`) : portraits et palmarès des 18 joueurs qui ont marqué l'histoire du bowling.
 
 # Texte :
 
